@@ -5,8 +5,8 @@
 3. eating and other distractions are discouraged
 4. all faithgames should be completed, for we should finish what we start
 5. the rules for individual frames must be followed:
-* frame 1 should be drawn with a single stroke using the initial randomly designated colour
-* frame 2 should be completed using an even number of brushstrokes so that each is paired
+    * frame 1 should be drawn with a single stroke using the initial randomly designated colour
+    * frame 2 should be completed using an even number of brushstrokes so that each is paired
 6. 
 7. 
 8. 
