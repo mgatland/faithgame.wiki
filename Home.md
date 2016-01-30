@@ -13,7 +13,7 @@
     * frame 6 should attempt to recreate frame 3
     * frame 7 has no special constraints
     * frame 8 should be a single colour
-    * frame 9 should be drawn but not be accessible
+    * frame 9 should be drawn but not accessible
     * frame 10 should depict a circular motif that signals the end of the faithgame
 6. 
 7. 
