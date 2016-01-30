@@ -1,1 +1,1 @@
-http://relto.elliothayward.net/play.html?p=f7be99440fd72d165e33
+https://dl.dropboxusercontent.com/u/4353469/faithgame002.html
