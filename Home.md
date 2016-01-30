@@ -1,7 +1,7 @@
 # Rules #
 
 1. the faithgame ritual shall take place in isolation and silence
-2. the faithgame ritual shall last 20 minutes
+2. the faithgame ritual shall last 16 minutes and 40 seconds
 3. during this time all distractions shall be avoided
 4. the faithgame ritual shall always result in a completed faithgame
 5. the rules for individual frames shall be followed:
