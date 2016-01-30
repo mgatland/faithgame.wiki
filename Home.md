@@ -1,22 +1,22 @@
 # Rules #
 
-1. roughly one hour should be designated towards the faithgame ritual
-2. faithgame should be used in isolation and silence
-3. eating and other distractions are discouraged
-4. all faithgames should be completed, for we should finish what we start
-5. the rules for individual frames must be followed:
-    * frame 1 should be drawn with a single stroke using the initial randomly designated colour
-    * frame 2 should be completed using an even number of brushstrokes
-    * frame 3 should use exactly three of the four colours
-    * frame 4 should use the fourth colour as its initial background
-    * frame 5 should use every colour as a link to another frame
-    * frame 6 should attempt to recreate frame 3
-    * frame 7 has no special constraints
-    * frame 8 should be a single colour
-    * frame 9 should be drawn but not accessible
-    * frame 10 should depict a circular motif that signals the end of the faithgame
-6. 
-7. 
-8. 
-9. modification of the source code to ease the burden of work is verboten
-10. faithgames must be released anonymously to compensate for human vanity
+1. the faithgame ritual shall take place in isolation and silence
+2. the faithgame ritual shall last 20 minutes
+3. during this time all distractions shall be avoided
+4. the faithgame ritual shall always result in a completed faithgame
+5. the rules for individual frames shall be followed:
+    * frame 1 shall be drawn with a single stroke using the colour first chosen for you
+    * frame 2 shall be completed using an even number of brushstrokes
+    * frame 3 shall use exactly three of the four colours
+    * frame 4 shall link to four other frames
+    * frame 5 shall be drawn with the left hand
+    * frame 6 shall attempt to recreate frame 3
+    * frame 7 shall be left blank
+    * frame 8 shall be drawn while contemplating the beauty of the natural world
+    * frame 9 shall be drawn, but no other frames may link to it
+    * frame 10 shall depict a circular motif and link to no other frames
+6. after the completion of a faithgame it shall be played
+7. faithgames shall be released anonymously
+8. faithgames shall not be imported into flickgame
+9. the source code shall not be modified to ease the burden of the ritual
+10. one hundred steps must be taken before repeating the faithgame ritual
